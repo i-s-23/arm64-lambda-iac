@@ -1,6 +1,6 @@
 module "lambda" {
   source  = "terraform-aws-modules/lambda/aws"
-  version = "8.13.2"
+  version = "8.13.3"
 
   function_name = var.function_name
   description   = var.description
